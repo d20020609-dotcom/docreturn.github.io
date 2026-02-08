@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTP_DocReturn</title>
+    <link rel="icon" type="image/png" href="source/images/logo16.png">
+    <link rel="icon" type="image/png" href="source/images/logo32.png">
+    <link rel="icon" type="image/png" href="source/images/logo64.png">
+    <link rel="icon" type="image/png" href="source/images/logo128.png">
+    <link rel="stylesheet" href="source/styles/styles.css">
+    <link rel="stylesheet" href="source/styles/navbar-style.css">
+    <link rel="stylesheet" href="source/styles/table-style.css">
+    <link rel="stylesheet" href="source/styles/search-style.css">
+    <link rel="stylesheet" href="source/styles/buttons-style.css">
+    <link rel="stylesheet" href="source/styles/footer-style.css">
+    <link rel="stylesheet" href="source/styles/service-style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <nav class="navbar">
+                <div class="img-cont">
+                    <img src="source/images/logo.png" alt="icon">
+                </div>
+                <ul class="navlist">
+                    <li><a href="index.html">Список документов</a></li>
+                    <li><a href="service.html">Сервис отзыва документов</a></li>
+                    <li><a href="info.html">Справка</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="main-container">
+            <div class="service-container">
+
+
+                <div class="left-column">
+                    <h3>Регистрация обращений</h3>
+                    <p>Штрихкод</p>
+                    <div class="barcode-container">
+                        <input type="text" id="barcodeInput" placeholder="Введите значение...">
+                    </div>
+                    <p>Комментарий</p>
+                    <div class="comment-container">
+                        <textarea placeholder="Введите комментарий..." rows="6" style="width:100%;"></textarea>
+                    </div>
+                    <p>Действие</p>
+                    <select class="action-select" id="actionSelect">
+                        <option value="" selected disabled>Выберите действие...</option>
+                        <option value="ReturnDoc">Вернуть</option>
+                        <option value="CancelReturnDoc">Отменить возврат</option>
+                    </select>
+                    <div class="button-container">
+                        <button class="btnProcess">Обработать</button>
+                    </div>
+                </div>
+                <div class="right-column">
+                    <h3>Мониторинг</h3>
+                    <div class="search-container">
+                        <p>Штрихкод</p>
+                        <div class="searchbar-container">
+                            <input type="text" id="searchInput" placeholder="Введите значение...">
+                            <div class="checkbox-container">
+                                <input type="checkbox" id="filterCheckbox">
+                                <label>Выводить только мои обращения</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table id="DocReturn" class="table">
+                            <thead>
+                                <tr>
+                                    <th>№</th>
+                                    <th>Штрихкод</th>
+                                    <th>Текст сообщения</th>
+                                    <th>Статус обращения</th>
+                                    <th>Пользователь</th>
+                                    <th>Причина возврата</th>
+                                    <th>Дата регистрации</th>
+                                    <th>Время возврата документа</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>123456</td>
+                                    <td>Данные 3</td>
+                                    <td>Данные 4</td>
+                                    <td>Данные 5</td>
+                                    <td>Данные 6</td>
+                                    <td>Данные 7</td>
+                                    <td>Данные 8</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="button-container">
+                        <button class="button-export">
+                            <img src="source/images/btnExport.png" alt="Export">
+                        </button>
+                        <button class="button-update">
+                            <img src="source/images/btnUpdate.png" alt="Update">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="authors">
+                <img src="source/images/t2.png" alt="icon">
+                <p>Служба развития и операционной эффективности</p>
+            </div>
+            <div class="help">
+                <p>Есть вопрос? Задай его нам!</p>
+                <button class="round-button">
+                    <a href="https://yandex.ru" target="_blank">
+                        <img src="source/images/btnHelp.png" alt="?">
+                    </a>
+                </button>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

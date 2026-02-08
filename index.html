@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTP_DocReturn</title>
+    <link rel="icon" type="image/png" href="source/images/logo16.png">
+    <link rel="icon" type="image/png" href="source/images/logo32.png">
+    <link rel="icon" type="image/png" href="source/images/logo64.png">
+    <link rel="icon" type="image/png" href="source/images/logo128.png">
+    <link rel="stylesheet" href="source/styles/styles.css">
+    <link rel="stylesheet" href="source/styles/navbar-style.css">
+    <link rel="stylesheet" href="source/styles/table-style.css">
+    <link rel="stylesheet" href="source/styles/search-style.css">
+    <link rel="stylesheet" href="source/styles/buttons-style.css">
+    <link rel="stylesheet" href="source/styles/footer-style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <nav class="navbar">
+                <div class="img-cont">
+                    <img src="source/images/logo.png" alt="icon">
+                </div>
+                <ul class="navlist">
+                    <li><a href="index.html">Список документов</a></li>
+                    <li><a href="service.html">Сервис отзыва документов</a></li>
+                    <li><a href="info.html">Справка</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="main-container">
+            <div class="search-container">
+                <p>Штрихкод</p>
+                <div class="searchbar-container">
+                    <input type="text" id="searchInput" placeholder="Введите значение...">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="filterCheckbox">
+                        <label>Выводить только мои обращения</label>
+                    </div>
+                </div>
+            </div>
+            <div class="table-container">
+                <table id="DocList" class="table">
+                    <thead>
+                        <tr>
+                            <th>№</th>
+                            <th>Штрихкод</th>
+                            <th>Тип документа</th>
+                            <th>Статус</th>
+                            <th>Дата принятия в работу</th>
+                            <th>Комментарий</th>
+                            <th>Участок учета</th>
+                            <th>Цоп обработки</th>
+                            <th>Дата документа</th>
+                            <th>номер документа</th>
+                            <th>ИНН КА</th>
+                            <th>Код КА</th>
+                            <th>Наименование КА</th>
+                            <th>ИД договора</th>
+                            <th>Сумма без НДС</th>
+                            <th>Сумма НДС</th>
+                            <th>Сумма с НДС</th>
+                            <th>Пакет ЮЗДО</th>
+                            <th>Штрихкод ЮЗДО</th>
+                            <th>Штрихкод диадок</th>
+                            <th>Сумма НДС ЮЗДО</th>
+                            <th>Сумма без НДС ЮЗДО </th>
+                            <th>Сумма с НДС ЮЗДО</th>
+                            <th>Создатель 1</th>
+                            <th>Создатель 2</th>
+                            <th>Ответственный</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- <tr>
+                        <td>Данные 1</td>
+                        <td>Данные 2</td>
+                        <td>Данные 3</td>
+                        <td>Данные 4</td>
+                        <td>Данные 5</td>
+                        <td>Данные 6</td>
+                    </tr> -->
+                    </tbody>
+                </table>
+
+            </div>
+            <div class="button-container">
+                <button class="button-export">
+                    <img src="source/images/btnExport.png" alt="Export">
+                </button>
+                <button class="button-update">
+                    <img src="source/images/btnUpdate.png" alt="Update">
+                </button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="authors">
+                <img src="source/images/t2.png" alt="icon">
+                <p>Служба развития и операционной эффективности</p>
+            </div>
+            <div class="help">
+                <p>Есть вопрос? Задай его нам!</p>
+                <button class="round-button">
+                    <a href="https://yandex.ru" target="_blank">
+                        <img src="source/images/btnHelp.png" alt="?">
+                    </a>
+                </button>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

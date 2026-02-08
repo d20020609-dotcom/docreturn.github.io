@@ -1,0 +1,18 @@
+.authors{
+    display: flex;
+    color: white;
+    align-items: center;
+}
+.authors img {
+    width: 100px;
+}
+.help{
+    display: flex;
+    color: white;
+    align-items: center;
+}
+@media (max-width: 500px) {
+    .footer-container{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: calibri;
+    font-size: 17px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-container {
+    margin: 20px;
+}
+.footer-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(48, 48, 48);
+    margin-top: 50px;
+}
+.info-container{
+     margin: 20px;
+}
+.info-container p{
+     margin-bottom: 20px;
+}
+.info-container img{
+    width: 200px;
+}

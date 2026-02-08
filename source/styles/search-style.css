@@ -1,0 +1,56 @@
+.search-container {
+    /* border: 1px solid #000000; */
+    border-radius: 4px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    color: rgb(48, 48, 48);
+    background-color: #ededed;
+}
+
+.search-container p {
+    margin-left: 10px;
+}
+
+.searchbar-container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 10px;
+    align-items: s;
+}
+
+.searchbar-container input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid rgb(61, 60, 60);
+    border-radius: 4px;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    /* background-color: aquamarine;
+    border: 1px solid #000000;  */
+}
+
+.checkbox-container input {
+    margin: 10px;
+    cursor: pointer;
+}
+
+.checkbox-container label {
+    cursor: pointer;
+    white-space: nowrap;
+    user-select: none;
+}
+
+@media (max-width: 500px) {
+    .searchbar-container {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .checkbox-container label {
+        white-space: wrap;
+    }
+
+}
